@@ -1,0 +1,165 @@
+[
+  {
+    "id": "react-101",
+    "title": "React Fundamentals",
+    "description": "Learn React from scratch using functional components, hooks, and best practices.",
+    "instructor": "Amina Ali",
+    "duration": "3h 20m",
+    "level": "Beginner",
+    "thumbnail": "https://images.unsplash.com/photo-1526378722484-cc5c5101d2f2?auto=format&fit=crop&w=1200&q=60",
+    "videoUrl": "https://www.youtube.com/embed/Ke90Tje7VS0",
+    "lessonsCount": 6,
+    "lessons": [
+      {
+        "id": "l1",
+        "title": "Intro to React & JSX",
+        "length": "12m",
+        "videoUrl": "https://www.youtube.com/embed/Ke90Tje7VS0"
+      },
+      {
+        "id": "l2",
+        "title": "Components, Props, State",
+        "length": "18m",
+        "videoUrl": "https://www.youtube.com/embed/35lXWvCuM8o"
+      },
+      {
+        "id": "l3",
+        "title": "Hooks: useState & useEffect",
+        "length": "22m",
+        "videoUrl": "https://www.youtube.com/embed/TNhaISOUy6Q"
+      },
+      {
+        "id": "l4",
+        "title": "Rendering Lists & Keys",
+        "length": "15m",
+        "videoUrl": "https://www.youtube.com/embed/0XSDAup85SA"
+      },
+      {
+        "id": "l5",
+        "title": "Forms & Controlled Inputs",
+        "length": "17m",
+        "videoUrl": "https://www.youtube.com/embed/IkMND33x0qQ"
+      },
+      {
+        "id": "l6",
+        "title": "Project: Build a mini app",
+        "length": "20m",
+        "videoUrl": "https://www.youtube.com/embed/bMknfKXIFA8"
+      }
+    ]
+  },
+  {
+    "id": "redux-toolkit",
+    "title": "State Management with Redux Toolkit",
+    "description": "Build scalable React apps with Redux Toolkit slices, thunks, and best patterns.",
+    "instructor": "Mohamed Hassan",
+    "duration": "2h 10m",
+    "level": "Intermediate",
+    "thumbnail": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=60",
+    "videoUrl": "https://www.youtube.com/embed/9zySeP5vH9c",
+    "lessonsCount": 5,
+    "lessons": [
+      {
+        "id": "l1",
+        "title": "Redux Toolkit overview",
+        "length": "14m",
+        "videoUrl": "https://www.youtube.com/embed/9zySeP5vH9c"
+      },
+      {
+        "id": "l2",
+        "title": "Slices & reducers",
+        "length": "20m",
+        "videoUrl": "https://www.youtube.com/embed/poQXNp9ItL4"
+      },
+      {
+        "id": "l3",
+        "title": "Async thunks",
+        "length": "16m",
+        "videoUrl": "https://www.youtube.com/embed/_shA5Xwe8_4"
+      },
+      {
+        "id": "l4",
+        "title": "RTK Query basics",
+        "length": "18m",
+        "videoUrl": "https://www.youtube.com/embed/3PZg7d8p0tQ"
+      },
+      {
+        "id": "l5",
+        "title": "Project patterns",
+        "length": "14m",
+        "videoUrl": "https://www.youtube.com/embed/4DqAvWonPAg"
+      }
+    ]
+  },
+  {
+    "id": "tailwind-ui",
+    "title": "Modern UI with Tailwind CSS",
+    "description": "Design responsive layouts quickly using Tailwind utilities and components.",
+    "instructor": "Layla Noor",
+    "duration": "1h 45m",
+    "level": "Beginner",
+    "thumbnail": "https://images.unsplash.com/photo-1555066932-e78dd8fb77bb?auto=format&fit=crop&w=1200&q=60",
+    "videoUrl": "https://www.youtube.com/embed/ft30zcMlFao",
+    "lessonsCount": 4,
+    "lessons": [
+      {
+        "id": "l1",
+        "title": "Tailwind basics",
+        "length": "13m",
+        "videoUrl": "https://www.youtube.com/embed/ft30zcMlFao"
+      },
+      {
+        "id": "l2",
+        "title": "Responsive design",
+        "length": "15m",
+        "videoUrl": "https://www.youtube.com/embed/ub4W4G0fTn0"
+      },
+      {
+        "id": "l3",
+        "title": "Reusable UI patterns",
+        "length": "19m",
+        "videoUrl": "https://www.youtube.com/embed/6uv1-2Zr9i0"
+      },
+      {
+        "id": "l4",
+        "title": "Build a landing page",
+        "length": "21m",
+        "videoUrl": "https://www.youtube.com/embed/1WmNXEVia8I"
+      }
+    ]
+  },
+  {
+    "id": "js-modern",
+    "title": "Modern JavaScript (ES6+)",
+    "description": "Master modern JavaScript fundamentals used in React apps: async, modules, and best practices.",
+    "instructor": "Omar Abdi",
+    "duration": "2h 55m",
+    "level": "Beginner",
+    "thumbnail": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=1200&q=60",
+    "videoUrl": "https://www.youtube.com/embed/PkZNo7MFNFg",
+    "lessonsCount": 6
+  },
+  {
+    "id": "react-router",
+    "title": "Routing with React Router",
+    "description": "Build multi-page UX with nested routes, route params, protected pages, and navigation patterns.",
+    "instructor": "Hodan Yusuf",
+    "duration": "1h 30m",
+    "level": "Intermediate",
+    "thumbnail": "https://images.unsplash.com/photo-1518779578993-ec3579fee39f?auto=format&fit=crop&w=1200&q=60",
+    "videoUrl": "https://www.youtube.com/embed/Ul3y1LXxzdU",
+    "lessonsCount": 5
+  },
+  {
+    "id": "web-accessibility",
+    "title": "Web Accessibility Essentials",
+    "description": "Create inclusive UI with semantic HTML, keyboard support, and accessible forms and navigation.",
+    "instructor": "Sara Ahmed",
+    "duration": "1h 20m",
+    "level": "Beginner",
+    "thumbnail": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=60",
+    "videoUrl": "https://www.youtube.com/embed/3f31oufqFSM",
+    "lessonsCount": 4
+  }
+]
+
